@@ -1,3 +1,5 @@
+//Brian Hernandez-Prueba tecnica
+
 import Link from 'next/link'
 import { getFilmById } from '@/app/actions/films'
 import { ArrowLeft, Calendar, User, Users } from 'lucide-react'

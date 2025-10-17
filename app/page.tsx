@@ -1,3 +1,4 @@
+//Brian Hernandez-Prueba tecnica
 import Link from 'next/link'
 import { getFilms } from './actions/films'
 import { Film } from 'lucide-react'
